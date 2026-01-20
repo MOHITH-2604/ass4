@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PICKLEBALL SIG</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+        }
+
+        .top {
+            height: 20%;
+            display: flex;
+        }
+
+        .logo {
+            width: 20%;
+        }
+
+        .heading {
+            width: 80%;
+        }
+
+        .menu {
+            height: 10%;
+        }
+
+        .main {
+            height: 70%;
+            display: flex;
+        }
+
+        .left {
+            width: 15%;
+        }
+
+        .content {
+            width: 85%;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Row -->
+    <div class="top">
+        <div class="logo">
+            <iframe src="logo.html"></iframe>
+        </div>
+
+        <div class="heading">
+            <iframe src="heading.html"></iframe>
+        </div>
+    </div>
+
+    <!-- Menu Row -->
+    <div class="menu">
+        <iframe src="horizontal.html"></iframe>
+    </div>
+
+    <!-- Main Row -->
+    <div class="main">
+        <div class="left">
+            <iframe src="left.html" name="leftFrame"></iframe>
+        </div>
+
+        <div class="content">
+            <iframe src="aboutWeb.html" name="mainFrame"></iframe>
+        </div>
+    </div>
+
+</body>
+</html>
